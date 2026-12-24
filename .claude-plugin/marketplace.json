@@ -1,0 +1,17 @@
+{
+  "name": "clawd-new-year-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial Clawd fan theme for the Claude Code desktop app: five pixel Clawds at a rooftop party on New Year's Eve."
+  },
+  "plugins": [
+    {
+      "name": "clawd-new-year-live",
+      "source": "./",
+      "description": "An unofficial fan theme: five pixel Clawds in party hats on a rooftop on New Year's Eve, with fireworks over a lit city and a ball that drops."
+    }
+  ]
+}

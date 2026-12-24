@@ -1,0 +1,24 @@
+{
+  "name": "clawd-new-year-live",
+  "version": "0.1.0",
+  "description": "New Year's Eve on a rooftop in pixel art with five Clawds in party hats, drawn live on your graphics card. One twirls a sparkler, one blows a party horn, one holds balloons, one dances, and one throws its arms up. Fireworks go up over a lit city, string lights take turns, 2027 glows in bulbs, and a ball of light slides down the tallest tower: when it lands, the sky fills and everyone jumps. Move the pointer to trail confetti, and press to set off a firework of your own. An unofficial fan theme. With quiet sound: distant pops and bright little bells.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/clawd-new-year-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "clawd",
+    "fan-theme",
+    "pixel-art",
+    "snow",
+    "winter",
+    "christmas",
+    "cozy",
+    "live"
+  ],
+  "repository": "https://github.com/claudefoliothemes/clawd-new-year-live"
+}
